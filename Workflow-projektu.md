@@ -1,4 +1,4 @@
-Jako kontroli wersji jak widać używamy gita, dobrze opisane jest on [tutaj](https://git-scm.com/book/en/v2)
+Jako kontroli wersji jak widać używamy gita, dobrze opisany jest on [tutaj](https://git-scm.com/book/en/v2)
 
 Management projektu bedzie na [Trello](https://trello.com/familiadexteam).
 
