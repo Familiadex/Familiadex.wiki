@@ -1,8 +1,8 @@
 By obejrzec mocki projektu:
 ```
 git clone https://github.com/Familiadex/Familiadex.git
-cd Familiadex/doc
+cd Familiadex/doc/UI
 open index.html
 ```
-Powinna sie otworzyc przegladarka i mozna sobie poklikać.
-Ewentualnie z poziomu gituba(bez interaktywnosci) - https://github.com/Familiadex/Familiadex/tree/master/doc
+Powinna się otworzyć przeglądarka i można sobie poklikać.
+Ewentualnie z poziomu gituba(bez interaktywnosci) - https://github.com/Familiadex/Familiadex/tree/master/doc/UI
