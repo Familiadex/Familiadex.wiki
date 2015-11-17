@@ -8,5 +8,5 @@ Akcje postaci `BackendAction` sa wybierane i wyrzucane przez port `modelUpdateCm
 Na postawie `BackendCmd` serwer zmienia model gry i odsyła wszystkim użytkownikom. 
 
 Podsumowując:
- * Frontend - Dump model rendering + actions dispatch based on `backendModel`
+ * Frontend - Dumb model rendering + actions dispatch based on `backendModel`
  * Backend - `BackendCmd` authorization and model changes based upon these
